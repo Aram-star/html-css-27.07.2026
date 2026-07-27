@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Headline{
+text-align: center;
+background-color: brown;
+color: aqua
+}
+
+.conteiner{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 30px;
+}
+
+.box{
+width: 100px;
+height: 100px;
+margin: 10px;
+
+}
+
+.box1{
+background-color: forestgreen
+}
+
+.box2{
+background-color: blue
+}
+
+.box3{
+background-color: crimson;
+}
+
+button{
+    background-color: chartreuse;
+    color: rgb(25, 0, 255)
+}
+
+.UFC{
+    color: brown
+}
+
+.Spain{
+    color: rgb(214, 214, 61)
+}
+
+.Yamal{
+    color: rgb(33, 195, 114)
+}
